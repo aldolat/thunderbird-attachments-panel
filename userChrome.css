@@ -36,10 +36,11 @@
     height: 100% !important;
 }
 
-/* La sidebar e il suo splitter coprono tutta l'altezza */
 #contactsSidebar {
     grid-column: 1 !important;
     grid-row: 1 / -1 !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
 }
 
 #contactsSplitter {
@@ -47,25 +48,21 @@
     grid-row: 1 / -1 !important;
 }
 
-/* Colonna destra: intestazione in cima */
 #MsgHeadersToolbar {
     grid-column: 3 !important;
     grid-row: 1 !important;
 }
 
-/* Barra di formattazione HTML (riga 2, visibile solo in modalità HTML) */
 #FormatToolbox {
     grid-column: 3 !important;
     grid-row: 2 !important;
 }
 
-/* Allegati subito sotto l'intestazione */
 #attachmentArea {
     grid-column: 3 !important;
     grid-row: 3 !important;
 }
 
-/* L'editor riempie lo spazio restante */
 #messageArea {
     grid-column: 3 !important;
     grid-row: 4 !important;
@@ -73,7 +70,6 @@
     overflow: hidden !important;
 }
 
-/* Splitter non più necessari nel nuovo layout */
 #headersSplitter {
     display: none !important;
 }
@@ -82,14 +78,7 @@
     display: none !important;
 }
 
-/* Allegati: altezza massima con scroll */
 #attachmentBucket {
     max-height: 120px !important;
     overflow-y: auto !important;
-}
-
-/* Rubrica: impedisce che il contenuto sfori oltre l'altezza della griglia */
-#contactsSidebar {
-    min-height: 0 !important;
-    overflow: hidden !important;
 }
