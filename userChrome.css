@@ -81,3 +81,15 @@
 #attachmentSplitter {
     display: none !important;
 }
+
+/* Allegati: altezza massima con scroll */
+#attachmentBucket {
+    max-height: 120px !important;
+    overflow-y: auto !important;
+}
+
+/* Rubrica: impedisce che il contenuto sfori oltre l'altezza della griglia */
+#contactsSidebar {
+    min-height: 0 !important;
+    overflow: hidden !important;
+}
