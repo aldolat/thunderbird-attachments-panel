@@ -30,30 +30,54 @@
  */
 
 #composeContentBox {
-    display: flex !important;
-    flex-direction: column !important;
+    display: grid !important;
+    grid-template-columns: var(--contactsSplitter-width, 222px) auto 1fr !important;
+    grid-template-rows: auto auto auto 1fr !important;
     height: 100% !important;
 }
 
+/* La sidebar e il suo splitter coprono tutta l'altezza */
+#contactsSidebar {
+    grid-column: 1 !important;
+    grid-row: 1 / -1 !important;
+}
+
+#contactsSplitter {
+    grid-column: 2 !important;
+    grid-row: 1 / -1 !important;
+}
+
+/* Colonna destra: intestazione in cima */
 #MsgHeadersToolbar {
-    order: 1 !important;
-    flex: 0 0 auto !important;
+    grid-column: 3 !important;
+    grid-row: 1 !important;
 }
 
+/* Barra di formattazione HTML (riga 2, visibile solo in modalità HTML) */
+#FormatToolbox {
+    grid-column: 3 !important;
+    grid-row: 2 !important;
+}
+
+/* Allegati subito sotto l'intestazione */
 #attachmentArea {
-    order: 2 !important;
-    flex: 0 0 auto !important;
-    min-height: 40px !important;
+    grid-column: 3 !important;
+    grid-row: 3 !important;
 }
 
+/* L'editor riempie lo spazio restante */
 #messageArea {
-    order: 3 !important;
-    flex: 1 1 auto !important;
-    display: flex !important;
-    flex-direction: column !important;
+    grid-column: 3 !important;
+    grid-row: 4 !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
 }
 
-#content-frame {
-    flex: 1 1 auto !important;
-    width: 100% !important;
+/* Splitter non più necessari nel nuovo layout */
+#headersSplitter {
+    display: none !important;
+}
+
+#attachmentSplitter {
+    display: none !important;
 }
