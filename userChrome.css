@@ -1,0 +1,59 @@
+/******
+ * Email reading
+ */
+
+#messagepanebox {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+#singleMessage {
+    order: 1 !important;
+}
+
+#attachmentView {
+    order: 2 !important;
+}
+
+#messagepane {
+    order: 3 !important;
+    flex: 1 1 auto !important;
+}
+
+#attachment-splitter {
+    display: none !important;
+}
+
+
+/******
+ * Email composing
+ */
+
+#composeContentBox {
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100% !important;
+}
+
+#MsgHeadersToolbar {
+    order: 1 !important;
+    flex: 0 0 auto !important;
+}
+
+#attachmentArea {
+    order: 2 !important;
+    flex: 0 0 auto !important;
+    min-height: 40px !important;
+}
+
+#messageArea {
+    order: 3 !important;
+    flex: 1 1 auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+#content-frame {
+    flex: 1 1 auto !important;
+    width: 100% !important;
+}
