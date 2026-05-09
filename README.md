@@ -51,8 +51,6 @@ The same logic is applied to the compose window.  The attachment bucket is moved
 attachment bucket is also capped at `120 px` in height (scrollable) to avoid it
 eating into the writing area.
 
----
-
 ## Installation
 
 1. Find (or create) your Thunderbird **profile folder**:
@@ -73,8 +71,6 @@ eating into the writing area.
 
 5. Restart Thunderbird.
 
----
-
 ## Compatibility
 
 | Thunderbird version | Status |
@@ -88,8 +84,6 @@ The snippet targets internal element IDs (`#messagepanebox`,
 may rename these IDs; check the
 [Thunderbird source](https://searchfox.org/comm-central/source) if something
 breaks after an update.
-
----
 
 ## How it works
 
@@ -109,8 +103,6 @@ spanning all rows on the left and the toolbar / attachment bucket / format bar /
 editor stacked in rows on the right.  Both splitters (`#headersSplitter`,
 `#attachmentSplitter`) are hidden for the same reason as above.
 
----
-
 ## Contributing
 
 Pull requests are welcome.  If the snippet breaks after a Thunderbird update,
@@ -118,8 +110,6 @@ please open an issue with:
 
 - Your Thunderbird version
 - Which part of the layout is broken (reading / composing / both)
-
----
 
 ## License
 
