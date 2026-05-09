@@ -53,12 +53,12 @@
     grid-row: 1 !important;
 }
 
-#FormatToolbox {
+#attachmentArea {
     grid-column: 3 !important;
     grid-row: 2 !important;
 }
 
-#attachmentArea {
+#FormatToolbox {
     grid-column: 3 !important;
     grid-row: 3 !important;
 }
